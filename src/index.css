@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Cera Pro';
+  src: local('Cera Pro Regular'), local('CeraPro-Regular');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cera Pro';
+  src: local('Cera Pro Medium'), local('CeraPro-Medium');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cera Pro';
+  src: local('Cera Pro Bold'), local('CeraPro-Bold');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --background: 220 14% 8%;
+    --foreground: 0 0% 100%;
+    --card: 220 12% 11%;
+    --card-foreground: 0 0% 100%;
+    --popover: 220 12% 11%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 258 46% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 12% 11%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 10% 16%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 258 46% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 10% 18%;
+    --input: 220 10% 18%;
+    --ring: 258 46% 60%;
+    --chart-1: 258 46% 60%;
+    --chart-2: 0 0% 100%;
+    --chart-3: 220 14% 8%;
+    --chart-4: 0 0% 100%;
+    --chart-5: 220 10% 55%;
+    --radius: 0.625rem;
+    --font-heading: 'Cera Pro', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-body: 'Cera Pro', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-display: 'Cera Pro', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    --sidebar-background: 220 12% 9%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 258 46% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 258 46% 60%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 220 10% 18%;
+    --sidebar-ring: 258 46% 60%;
+  }
+
+  .dark {
+    --background: 220 14% 8%;
+    --foreground: 0 0% 100%;
+    --card: 220 12% 11%;
+    --card-foreground: 0 0% 100%;
+    --popover: 220 12% 11%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 258 46% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 12% 11%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 10% 16%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 258 46% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 10% 18%;
+    --input: 220 10% 18%;
+    --ring: 258 46% 60%;
+    --chart-1: 258 46% 60%;
+    --chart-2: 0 0% 100%;
+    --chart-3: 220 14% 8%;
+    --chart-4: 0 0% 100%;
+    --chart-5: 220 10% 55%;
+    --sidebar-background: 220 12% 9%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 258 46% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 258 46% 60%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 220 10% 18%;
+    --sidebar-ring: 258 46% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(270 60% 2%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(270 30% 18%);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(330 100% 50%);
+}
